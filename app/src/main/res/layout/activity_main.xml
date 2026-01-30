@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/name_app"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/purple_700"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/new_activity"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/purple_700"/>
+
+    <EditText
+        android:id="@+id/etNombreAct"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Name.."
+        android:inputType="textCapSentences|textNoSuggestions"
+        android:layout_marginBottom="12dp"
+        android:minHeight="48dp"/>
+
+    <EditText
+        android:id="@+id/etMinutos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Duration in minutes.."
+        android:inputType="number"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="24dp"
+        android:minHeight="48dp"/>
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_save"
+        android:layout_marginBottom="12dp"/>
+
+    <Button
+        android:id="@+id/btnIrSensores"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_sensor"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/teal_700"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title_history"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

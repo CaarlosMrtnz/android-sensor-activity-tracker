@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Actividad física y sensores</string>
+    <string name="new_activity">New activity</string>
+    <string name="name_app">FitActivity</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_sensor">Sensor mode</string>
+    <string name="title_history">Workout history</string>
+    <string name="label_status">Sensor status</string>
+    <string name="title_activity">Título de la actividad</string>
+    <string name="btn_wait">Waiting...</string>
+    <string name="btn_back">Back</string>
+    <string name="sample_date">Just now</string>
+    <string name="sample_duration">45 min</string>
+    <string name="sample_name_activity">Running</string>
+</resources>
